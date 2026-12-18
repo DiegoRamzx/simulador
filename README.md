@@ -1,0 +1,2 @@
+Los motores de propulsión tienen distintas aplicaciones y ramas. Para este proyecto quise modelar los 3 tipos principales tomando como base el clásico turborreactor, y expandiéndolo a turbofán, turbohélice, e incluso incluyendo un estatorreactor (ramjet).
+El objetivo era construir un simulador interactivo que fuera intuitivo y visual, donde no necesites un grado técnico especializado para entender cómo opera el Ciclo Brayton y ver la física del flujo de aire y temperatura en tiempo real.
